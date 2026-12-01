@@ -2,7 +2,7 @@ FROM docker.io/lijiaoning/inforbio:4.5.3
 
 LABEL org.opencontainers.image.licenses="GPL-3.0"
 
-ENV RSTUDIO_VERSION=2026.10.1+239
+ENV RSTUDIO_VERSION=2026.11.1+204
 ENV PATH=/usr/lib/rstudio-server/bin:$PATH
 
 RUN /docker_scripts/install_rstudio.sh
